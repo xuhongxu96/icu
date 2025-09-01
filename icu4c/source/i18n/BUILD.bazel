@@ -71,21 +71,21 @@ cc_library(
     includes = ["."],
     deps = [
         ":headers",
-        ":uclean_i18n",
-        "//icu4c/source/common:bytestream",
+        
+        
         "//icu4c/source/common:normalizer2",
-        "//icu4c/source/common:platform",
+        
         "//icu4c/source/common:propname",
-        "//icu4c/source/common:resourcebundle",
-        "//icu4c/source/common:service_registration",
+        
+        
         "//icu4c/source/common:ucharstrieiterator",
-        "//icu4c/source/common:uiter",
-        "//icu4c/source/common:ulist",
-        "//icu4c/source/common:unifiedcache",
+        
+        
+        
         "//icu4c/source/common:uset",
         "//icu4c/source/common:usetiter",
         "//icu4c/source/common:utrie2",
-        "//icu4c/source/common:uvector32",
+        
         "//icu4c/source/common:uvector64",
     ],
     local_defines = [
@@ -103,11 +103,11 @@ cc_library(
         "collationweights.cpp",
     ],
     includes = ["."],
-    deps = [
+    deps = ["//icu4c/source/common:uvector32","//icu4c/source/common:utrie2_builder","//icu4c/source/common:uhash","//icu4c/source/common:ucharstrie","//icu4c/source/common:resourcebundle","//icu4c/source/common:bytestrie","//icu4c/source/common:ucase","//icu4c/source/common:uniset_props",
         ":collation",
-        "//icu4c/source/common:canonical_iterator",
+        
         "//icu4c/source/common:ucharstriebuilder",
-        "//icu4c/source/common:uset_props"
+        
     ],
     local_defines = [
         "U_I18N_IMPLEMENTATION",
@@ -121,8 +121,8 @@ cc_library(
     ],
     hdrs = ["ucln_in.h"],
     includes = ["."],
-    deps = [
-        "//icu4c/source/common:platform",
+    deps = ["//icu4c/source/common:headers",
+        
     ],
     local_defines = [
         "U_I18N_IMPLEMENTATION",
